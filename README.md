@@ -33,13 +33,13 @@ To run the build of this project, download the zip file from the repository link
 ----------------------------------------------------------------------------------------------------------------------------
 # Mechanics
 ### 1. Player Mechanics
-* **Walk**: Hold `W`, `A`, `S`, or `D` and point your cursor in the direction you want to move in. ![Player Walk ](walk_gif_compressed.gif)
+* **Walk**: Hold `W`, `A`, `S`, or `D` and point your cursor in the direction you want to move in. ![Player Walk ](walk_compressed_2.gif)
 * **Sprint**: Hold Shift while moving. ![Player Sprint ](run_gif_compressed.gif)
 * **Jump**: Click the Space Bar to jump (this can be done while walking or sprinting). ![Player Jump ](jump_gif_compressed.gif)
-* **Multi-Attack Combo**: Click `F` 1-3 times for a chain of up to three attacks. ![Player Attack Combo ](attack_combo_gif_compressed.gif)
+* **Multi-Attack Combo**: Click `F` 1-3 times for a chain of up to three attacks. ![Player Attack Combo ](attack_combo_compressed_2.gif)
 
 ### 2. Enemy Mechanics
-* **Multi-State Machine**: The enemy's behavior will change depending where the player lies within their line-of-sight. (patrol, alert, investigate, chase, and attack). To recognize which state the enemy is in, their animation and sphere on top of its head will change. ![Enemy Multi-State ](enemy_mutlistate_gif_compressed.gif)
+* **Multi-State Machine**: The enemy's behavior will change depending where the player lies within their line-of-sight. (patrol, alert, investigate, chase, and attack). To recognize which state the enemy is in, their animation and sphere on top of its head will change. ![Enemy Multi-State ](enemy_multistate_compressed_2.gif)
 * **Damage Taken Feedback**: The enemy will flash red and its health bar will decrease when it is struck. ![Enemy Damage Feedback ](red_flash_gif_compressed.gif)
 * **Dissolve on Death**: The enemy will dissolve when it's health reaches 0. ![Enemy Dissolve ](dissolve_gif_compressed.gif)
 
